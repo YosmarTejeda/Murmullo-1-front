@@ -1,0 +1,21 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "murmullo-eb011",
+          "appId": "1:665274769450:android:c2aac45a3aea14f20de353",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "murmullo-eb011",
+          "configurations": {
+            "android": "1:665274769450:android:c2aac45a3aea14f20de353"
+          }
+        }
+      }
+    }
+  }
+}

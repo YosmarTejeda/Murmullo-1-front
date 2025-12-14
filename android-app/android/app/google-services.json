@@ -1,0 +1,54 @@
+{
+  "project_info": {
+    "project_number": "665274769450",
+    "project_id": "murmullo-eb011",
+    "storage_bucket": "murmullo-eb011.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:665274769450:android:c2aac45a3aea14f20de353",
+        "android_client_info": {
+          "package_name": "com.example.proyectos"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "665274769450-549pjjpd37alb2n198sklr97bfa874h9.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.proyectos",
+            "certificate_hash": "e6ac38a89660f15c7479b16842b54a817d65ea77"
+          }
+        },
+        {
+          "client_id": "665274769450-neam88ossqfe20t96d18p4f1ras9m80n.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC71z6fNJZzXkPkIsvu4u7hTay40HbOEKw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "665274769450-neam88ossqfe20t96d18p4f1ras9m80n.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "665274769450-4m5a5tf30b15lcpql3tor72kb1h1l1d5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.proyectos"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
